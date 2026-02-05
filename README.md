@@ -1,16 +1,27 @@
-## Hi there 👋
+# Jonathan Walker
 
-<!--
-**w-lk-r/w-lk-r** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer based in Nagano, Japan, building bilingual applications and tools for athletes.
 
-Here are some ideas to get you started:
+## Current Work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Mobile & Web Development**
+- React Native + Expo applications with English/Japanese localization
+- Next.js projects with TypeScript and modern state management
+- Video analysis tools for athletic training
+
+**Personal Projects**
+- Training dashboards and PR tracking systems
+- Timer applications for interval training
+- Weightlifting technique analysis tools
+
+## Tech Stack
+
+React Native · Expo · Next.js · TypeScript · i18n · Web APIs
+
+## Find Me
+
+[w-lk-r.com](https://w-lk-r.com)
+
+---
+
+*Building at 1000m in the Japanese Alps*
